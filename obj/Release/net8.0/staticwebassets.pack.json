@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "/home/leocaniamelo/RiderProjects/ColorMixer/ColorMixer.Client/bin/Release/net8.0/wwwroot/_framework/blazor.webassembly.js",
+      "PackagePath": "staticwebassets/_framework/blazor.webassembly.js"
+    },
+    {
+      "Id": "/home/leocaniamelo/RiderProjects/ColorMixer/ColorMixer.Client/obj/Release/net8.0/compressed/gmvdlzl5p3.gz",
+      "PackagePath": "staticwebassets/_framework/blazor.webassembly.js.gz"
+    },
+    {
+      "Id": "/home/leocaniamelo/RiderProjects/ColorMixer/ColorMixer.Client/obj/Release/net8.0/scopedcss/bundle/ColorMixer.Client.styles.css",
+      "PackagePath": "staticwebassets/ColorMixer.Client.styles.css"
+    },
+    {
+      "Id": "/home/leocaniamelo/RiderProjects/ColorMixer/ColorMixer.Client/wwwroot/css/app.css",
+      "PackagePath": "staticwebassets/css/app.css"
+    },
+    {
+      "Id": "/home/leocaniamelo/RiderProjects/ColorMixer/ColorMixer.Client/wwwroot/css/bootstrap/bootstrap.min.css",
+      "PackagePath": "staticwebassets/css/bootstrap/bootstrap.min.css"
+    },
+    {
+      "Id": "/home/leocaniamelo/RiderProjects/ColorMixer/ColorMixer.Client/wwwroot/css/bootstrap/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/css/bootstrap/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/home/leocaniamelo/RiderProjects/ColorMixer/ColorMixer.Client/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "/home/leocaniamelo/RiderProjects/ColorMixer/ColorMixer.Client/wwwroot/icon-192.png",
+      "PackagePath": "staticwebassets/icon-192.png"
+    },
+    {
+      "Id": "/home/leocaniamelo/RiderProjects/ColorMixer/ColorMixer.Client/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/home/leocaniamelo/RiderProjects/ColorMixer/ColorMixer.Client/wwwroot/sample-data/weather.json",
+      "PackagePath": "staticwebassets/sample-data/weather.json"
+    },
+    {
+      "Id": "obj/Release/net8.0/staticwebassets/msbuild.ColorMixer.Client.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Release/net8.0/staticwebassets/msbuild.build.ColorMixer.Client.props",
+      "PackagePath": "build\\ColorMixer.Client.props"
+    },
+    {
+      "Id": "obj/Release/net8.0/staticwebassets/msbuild.buildMultiTargeting.ColorMixer.Client.props",
+      "PackagePath": "buildMultiTargeting\\ColorMixer.Client.props"
+    },
+    {
+      "Id": "obj/Release/net8.0/staticwebassets/msbuild.buildTransitive.ColorMixer.Client.props",
+      "PackagePath": "buildTransitive\\ColorMixer.Client.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
